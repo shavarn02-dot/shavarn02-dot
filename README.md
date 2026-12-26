@@ -17,25 +17,50 @@
 
 ## 👨‍💻 About Me
 
+> **I turn LLM ideas into working products** — RAG pipelines, AI agents and developer tools that people can actually use, not just demos.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🔭 What I build
+- **RAG & semantic search** systems with LangChain and FAISS
+- **Agentic AI** and AI-powered developer tools
+- **Python backends** with FastAPI, shipped end to end
+- Full-stack AI products with TypeScript, React and Cloudflare Workers
+
+</td>
+<td width="50%" valign="top">
+
+### ⚡ How I work
+- Ship first, polish fast — real products over slideware
+- Automate anything I would otherwise do twice
+- Evidence over vibes: tests, logs and measurable results
+- Currently contributing to **open source** in the AI ecosystem
+
+</td>
+</tr>
+</table>
+
 ```yaml
-name: Sarthak Shavarn
-role: AI/ML Undergrad & GenAI Builder
-education: B.Tech AIML, ADGITM (GGSIPU), 2024-2028
-location: New Delhi, India
-experience: AI Full Stack Developer Intern @ Incrivelsoft (Jun-Oct 2026)
-focus:
-  - Generative AI / LLM applications
-  - RAG pipelines & semantic search
-  - Agentic AI & AI-powered developer tools
-  - Python backends with FastAPI
-currently: Building real AI products and starting my open-source journey
-open_to: GenAI / LLM / RAG, AI/ML and Python backend internships
+sarthak:
+  role: AI/ML Undergrad & GenAI Builder
+  based_in: New Delhi, India
+  education: B.Tech AIML, ADGITM (GGSIPU), 2024-2028
+  experience: AI Full Stack Developer Intern @ Incrivelsoft (Jun-Oct 2026)
+  core_stack: [Python, TypeScript, FastAPI, LangChain, FAISS, React, SQL, Cloudflare Workers]
+  shipped:
+    - RepoPilot: evidence-grounded repo health checks, PR review and issue triage
+    - FileSure CIN Checker: Indian CIN & LLPIN validator and decoder
+    - Recovio: AI accounts receivable automation
+  currently: Building real AI products and starting my open-source journey
+  open_to: GenAI / LLM / RAG, AI/ML and Python backend internships
+  portfolio: https://shavarn.in/
 ```
 
-- 🔭 I build **AI-powered applications** end to end — from RAG pipelines to full-stack products
-- 🌱 Currently levelling up in **agentic AI** and contributing to **open source**
-- 🎯 Goal: ship products people actually use, not just demos
-- ⚡ Fun fact: I would rather automate it than do it twice
+- 🎯 **Goal:** ship products people actually use, not just demos
+- 🌱 **Now:** levelling up in agentic AI and contributing to open source
+- 💬 **Ask me about:** RAG pipelines, LLM apps, FastAPI backends and AI developer tools
 
 ---
 
