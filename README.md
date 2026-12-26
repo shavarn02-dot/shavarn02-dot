@@ -41,16 +41,6 @@ open_to: GenAI / LLM / RAG, AI/ML and Python backend internships
 
 ## 🚀 Featured Projects
 
-<div align="center">
-
-<a href="https://github.com/shavarn02-dot/RepoPilot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=shavarn02-dot&repo=RepoPilot&theme=tokyonight&hide_border=true" alt="RepoPilot"/></a>
-<a href="https://github.com/shavarn02-dot/filesure-cin-checker"><img src="https://github-readme-stats.vercel.app/api/pin/?username=shavarn02-dot&repo=filesure-cin-checker&theme=tokyonight&hide_border=true" alt="filesure-cin-checker"/></a>
-
-<a href="https://github.com/shavarn02-dot/recovio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=shavarn02-dot&repo=recovio&theme=tokyonight&hide_border=true" alt="Recovio"/></a>
-<a href="https://github.com/shavarn02-dot/leetcode"><img src="https://github-readme-stats.vercel.app/api/pin/?username=shavarn02-dot&repo=leetcode&theme=tokyonight&hide_border=true" alt="LeetCode"/></a>
-
-</div>
-
 | Project | What it does |
 |---|---|
 | 🤖 [**RepoPilot**](https://github.com/shavarn02-dot/RepoPilot) | Evidence-grounded repository health checks, PR review, issue triage, and visual debugging |
@@ -87,20 +77,7 @@ open_to: GenAI / LLM / RAG, AI/ML and Python backend internships
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=shavarn02-dot&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="170" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shavarn02-dot&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top languages"/>
-
-<br/>
-
 <img src="https://streak-stats.demolab.com/?user=shavarn02-dot&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shavarn02-dot&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph"/>
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=shavarn02-dot&theme=onedark&no-frame=true&no-bg=true&column=6&margin-w=8" alt="GitHub trophies"/>
 
 </div>
 
